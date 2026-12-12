@@ -12,7 +12,8 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "dist"
 CONFIG = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
-MARKDOWN = "markdown-raw_html-raw_attribute-raw_tex-fenced_divs-bracketed_spans"
+# CommonMark lets an unindented heading end a list on the very next line.
+MARKDOWN = "commonmark_x-raw_html-raw_attribute-fenced_divs-bracketed_spans"
 BASE_URL = (os.environ.get("SITE_BASE_URL") or "").rstrip("/")
 BASE = urlsplit(BASE_URL).path.rstrip("/")
 if BASE_URL and (urlsplit(BASE_URL).scheme not in {"https", "http"} or not urlsplit(BASE_URL).netloc):

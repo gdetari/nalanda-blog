@@ -27,7 +27,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .entries time { margin-top: .4rem; display: block; }
 .prose { margin-block: 2.65rem; overflow-wrap: anywhere; }
 .prose p, .prose ul, .prose ol { margin-block: 1.15rem; }
-.prose h2, .prose h3 { margin-block: 2rem .9rem; }
+.prose :is(h2, h3, h4, h5, h6) { margin-block: 2rem .9rem; }
 blockquote { border-inline-start: .2rem solid var(--line); padding-inline-start: 1.25rem; margin-inline: 0; color: var(--muted); }
 pre { background: var(--wash); padding: 1rem; overflow: auto; font-size: .88rem; }
 code { font-size: .85em; }
