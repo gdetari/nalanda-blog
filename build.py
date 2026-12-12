@@ -1,6 +1,5 @@
 """Build a publication from the Markdown files intentionally placed in posts/."""
 from datetime import date
-from hashlib import sha256
 from html import escape
 import json
 import os
@@ -12,7 +11,6 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "dist"
-CSS_VERSION = sha256((ROOT / "style.css").read_bytes()).hexdigest()[:12]
 CONFIG = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 MARKDOWN = "markdown-raw_html-raw_attribute-raw_tex-fenced_divs-bracketed_spans"
 BASE_URL = (os.environ.get("SITE_BASE_URL") or "").rstrip("/")
@@ -56,7 +54,7 @@ def page(title, content, description="", path="/"):
 <meta name="description" content="{e(description or CONFIG["description"])}">
 <title>{e(display_title)}</title>
 {canonical}
-<link rel="stylesheet" href="{e(BASE)}/style.css?v={CSS_VERSION}">
+<link rel="stylesheet" href="{e(BASE)}/style.css">
 </head>
 <body>
 <header><div class="frame"><a class="brand" href="{e(BASE)}/">{e(sitename)}</a></div></header>
