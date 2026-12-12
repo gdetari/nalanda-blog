@@ -107,6 +107,5 @@ for term, slug, title, description, article in sorted(posts, reverse=True):
     entries.append(f'<li><a href="{e(BASE + path)}">{e(title)}</a>{post_date(term)}</li>')
 listing = '<ul class="entries">' + "".join(entries) + "</ul>" if entries else "<p>No posts yet.</p>"
 description = f'<p>{e(CONFIG["description"])}</p>' if CONFIG["description"] else ""
-home = f'<h1>{e(CONFIG["title"])}</h1>{description}{listing}'
-(OUT / "index.html").write_text(page(CONFIG["title"], home), encoding="utf-8")
+(OUT / "index.html").write_text(page(CONFIG["title"], description + listing), encoding="utf-8")
 print(f"Built {len(posts)} post(s).")
