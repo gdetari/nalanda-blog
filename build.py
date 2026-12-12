@@ -102,7 +102,8 @@ for term, slug, title, description, article in sorted(posts, reverse=True):
     path = f"/posts/{slug}/"
     folder = OUT / path.lstrip("/")
     folder.mkdir(parents=True)
-    heading = f'<h1 style="--title-length: {len(title)}">{e(title)}</h1>'
+    title_class = ' class="long-title"' if len(title) > 48 else ''
+    heading = f'<h1{title_class}>{e(title)}</h1>'
     content = f'<article>{heading}{post_date(term)}<div class="prose">{article}</div></article>'
     (folder / "index.html").write_text(page(title, content, description, path), encoding="utf-8")
     entries.append(f'<li><a href="{e(BASE + path)}">{e(title)}</a>{post_date(term)}</li>')
