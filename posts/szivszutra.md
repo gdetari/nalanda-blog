@@ -4,7 +4,7 @@ date: 2026-12-12
 ---
 **A bölcsesség tökéletességének szútrája**
 
-*[Szkt. Árja Bhagavatí Pradzsnyápáramitá Hridaja Szútra, tib. serab nyingpo]*
+*[szkt. Árja Bhagavatí Pradzsnyápáramitá Hridaja Szútra, tib. serab nyingpo]*
 
 Leborulok a nemes Három Ékkő előtt.
 
@@ -19,7 +19,7 @@ Erre a nemes Avalókitésvara bódhiszattva mahászattva így szólt a tisztelet
 > Az üresség nem más, mint a forma.  
 > A forma sem más, mint az üresség.
 
-Ugyanígy az érzés, a megkülönböztetés, a képzőtényezők és a tudat is üres. Sáriputra, ugyanígy minden jelenség üres: nincs jellemzője; nem keletkezik, és nem szűnik meg; folttalan, és folttól sem mentes; nem fogyatkozik, és nem telik meg. Sáriputra, ezért az ürességben nincs forma, nincs érzés, nincs megkülönböztetés, nincs képzőtényező, nincs tudat; nincs szem, nincs fül, nincs orr, nincs nyelv, nincs test, nincs értelem; nincs látható forma, nincs hang, nincs szag, nincs íz, nincs tapintható tárgy, és nincs jelenség. Nincs szem elem, és így tovább, egészen az értelem elemig és az értelmi tudat elemig. Nincs tudatlanság, nincs tudatlanság felszámolása, és így tovább, egészen az öregedésig és halálig, valamint az öregedés és halál felszámolásáig. Ugyanígy nincs szenvedés, eredet, megszűnés és út; nincs magasztos bölcsesség, nincs elérés, nincs el nem érés sem.”
+Ugyanígy az érzés, a megkülönböztetés, a képzőtényezők és a tudat is üres. Sáriputra, hasonlóképpen minden jelenség üres: nincs jellemzője; nem keletkezik, és nem szűnik meg; folttalan, és folttól sem mentes; nem fogyatkozik, és nem telik meg. Sáriputra, ezért az ürességben nincs forma, nincs érzés, nincs megkülönböztetés, nincs képzőtényező, nincs tudat; nincs szem, nincs fül, nincs orr, nincs nyelv, nincs test, nincs értelem; nincs látható forma, nincs hang, nincs szag, nincs íz, nincs tapintható tárgy, és nincs jelenség. Nincs szem elem, és így tovább, egészen az értelem elemig és az értelmi tudat elemig. Nincs tudatlanság, nincs tudatlanság felszámolása, és így tovább, egészen az öregedésig és halálig, valamint az öregedés és halál felszámolásáig. Ugyanígy nincs szenvedés, eredet, megszűnés és út; nincs magasztos bölcsesség, nincs elérés, nincs el nem érés sem.”
 
 „Sáriputra, mivel tehát nincs elérés, a bódhiszattvák a bölcsesség tökéletességére, a fátyol nélküli és ezért félelem nélküli elmére támaszkodva maradnak. A torzulásokat végképp meghaladva eljutnak a nirvána végpontjára. A három idő összes buddhája is a bölcsesség tökéletességére támaszkodva ébred fel közvetlenül és teljesen a felülmúlhatatlan, tökéletes, teljes megvilágosodásra.
 
