@@ -17,7 +17,6 @@ time { font: .82rem/1.4 system-ui, sans-serif; color: var(--muted); }
 main.frame { min-height: 63vh; padding-block: clamp(3rem, 10vw, 6.5rem) 4rem; }
 h1, h2, h3 { line-height: 1.14; letter-spacing: -.025em; text-wrap: balance; }
 h1 { font-size: clamp(2.5rem, 9vw, 4.4rem); margin: .85rem 0 1rem; overflow-wrap: anywhere; }
-.long-title { font-size: clamp(2.125rem, 6vw, 2.75rem); }
 h2 { font-size: 1.65rem; }
 h3 { font-size: 1.3rem; }
 a { color: var(--accent); text-underline-offset: .16em; }
