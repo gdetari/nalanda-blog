@@ -8,20 +8,20 @@ date: 2026-12-12
 
 Leborulok a nemes Három Ékkő előtt.
 
-Így hallottam egy alkalommal. A Buddha Rádzsagrihában, a Keselyű-csúcson időzött, a szerzetesek nagy közösségével és a bódhiszattvák nagy közösségével együtt. Ebben az időben a Buddha a jelenségeket számba vevő Mély Megvilágítás összpontosításába merült. Eközben a nemes Avalókitésvara bódhiszattva mahászattva magát a bölcsesség mély tökéletességének gyakorlatát szemlélte, és az öt halmazt is öntermészettől üresnek látta.
+Így hallottam egy alkalommal. A Buddha Rádzsagrihában, a Keselyű-csúcson időzött, a szerzetesek nagy közösségével és a bódhiszattvák nagy közösségével együtt. Akkor a Buddha a jelenségek kategóriáira irányuló, Mély Megvilágítás nevű összpontosításba merült. Ugyanekkor a nemes Avalókitésvara bódhiszattva mahászattva magát a bölcsesség mély tökéletességének gyakorlatát szemlélve, és az öt halmazt is öntermészettől üresnek látta.
 
 Ekkor a Buddha ereje által a tiszteletre méltó Sáriputra így szólt a nemes Avalókitésvara bódhiszattva mahászattvához: „Hogyan képezze magát a nemzetség bármely gyermeke, aki a bölcsesség mély tökéletességét kívánja gyakorolni?”
 
-Erre a nemes Avalókitésvara bódhiszattva mahászattva így szólt a tiszteletre méltó Sáradvatíputrához: „Sáriputra, a nemzetség bármely fia vagy leánya, aki a bölcsesség mély tökéletességét kívánja gyakorolni, úgy szemlélje, hogy újra meg újra helyesen látja: az öt halmaz is öntermészettől üres.
+Erre a nemes Avalókitésvara bódhiszattva mahászattva így szólt a tiszteletre méltó Sáradvatíputrához: „Sáriputra, a nemzetség bármely fia vagy leánya, aki a bölcsesség mély tökéletességét kívánja gyakorolni, az úgy szemléljen, hogy helyesen, újra meg újra látja: az öt halmaz is öntermészettől üres.
 
 > A forma üres.  
 > Az üresség forma.  
 > Az üresség nem más, mint a forma.  
 > A forma sem más, mint az üresség.
 
-Ugyanígy az érzés, a megkülönböztetés, a képzőtényezők és a tudat is üres. Sáriputra, hasonlóképpen minden jelenség üres: nincs jellemzője; nem keletkezik, és nem szűnik meg; folttalan, és folttól sem mentes; nem fogyatkozik, és nem telik meg. Sáriputra, ezért az ürességben nincs forma, nincs érzés, nincs megkülönböztetés, nincs képzőtényező, nincs tudat; nincs szem, nincs fül, nincs orr, nincs nyelv, nincs test, nincs értelem; nincs látható forma, nincs hang, nincs szag, nincs íz, nincs tapintható tárgy, és nincs jelenség. Nincs szem elem, és így tovább, egészen az értelem elemig és az értelmi tudat elemig. Nincs tudatlanság, nincs tudatlanság felszámolása, és így tovább, egészen az öregedésig és halálig, valamint az öregedés és halál felszámolásáig. Ugyanígy nincs szenvedés, eredet, megszűnés és út; nincs magasztos bölcsesség, nincs elérés, nincs el nem érés sem.”
+Ugyanígy az érzés, a megkülönböztetés, a képzőtényezők és a tudat is üres. Sáriputra, hasonlóképpen minden jelenség üres: nincs jellemzője; nem keletkezik, és nem szűnik meg; folttalan, és folttól sem mentes; nem fogyatkozik, és nem telik meg. Sáriputra, ezért az ürességben nincs forma, nincs érzés, nincs megkülönböztetés, nincs képzőtényező, nincs tudat; nincs szem, nincs fül, nincs orr, nincs nyelv, nincs test, nincs értelem; nincs látható forma, nincs hang, nincs szag, nincs íz, nincs tapintható tárgy, és nincs jelenség. Nincs szem elem, és így tovább, egészen az értelem elemig és az értelmi tudat elemig. Nincs tudatlanság, nincs a tudatlanság elenyészése, és így tovább, egészen az öregedésig és halálig, valamint az öregedés és halál elenyészéséig. Ugyanígy nincs szenvedés, eredet, megszűnés és út; nincs magasztos bölcsesség, nincs elérés, nincs el nem érés sem.”
 
-„Sáriputra, mivel tehát nincs elérés, a bódhiszattvák a bölcsesség tökéletességére, a fátyol nélküli és ezért félelem nélküli elmére támaszkodva maradnak. A torzulásokat végképp meghaladva eljutnak a nirvána végpontjára. A három idő összes buddhája is a bölcsesség tökéletességére támaszkodva ébred fel közvetlenül és teljesen a felülmúlhatatlan, tökéletes, teljes megvilágosodásra.
+„Sáriputra, mivel nincs elérés, a bódhiszattvák szüntelenül a bölcsesség tökéletességére támaszkodnak: a fátyol nélküli és így félelem nélküli elmére. A torzulásokat végképp meghaladva eljutnak a nirvána végpontjára. A három idő összes buddhája is a bölcsesség tökéletességére támaszkodva ébred rá közvetlenül és hiánytalanul a felülmúlhatatlan, tökéletes, teljes megvilágosodásra.
 
 Ezért a bölcsesség tökéletességének mantráját, a nagy tudás mantráját, a felülmúlhatatlan mantrát, a páratlannal egyenrangú mantrát, a minden szenvedést maradéktalanul lecsillapító mantrát igaznak kell tudni, mert nem hamis.
 
