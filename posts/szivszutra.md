@@ -8,7 +8,7 @@ date: 2026-12-12
 
 Leborulok a nemes Három Ékkő előtt.
 
-Így hallottam egy alkalommal. A Buddha Rádzsagrihában, a Keselyű-csúcson időzött, a szerzetesek nagy közösségével és a bódhiszattvák nagy közösségével együtt. Akkor a Buddha a jelenségek kategóriáira irányuló, Mély Megvilágítás nevű összpontosításba merült. Ugyanekkor a nemes Avalókitésvara bódhiszattva mahászattva magát a bölcsesség mély tökéletességének gyakorlatát szemlélve, és az öt halmazt is öntermészettől üresnek látta.
+Így hallottam egy alkalommal. A Buddha Rádzsagrihában, a Keselyű-csúcson időzött, a szerzetesek nagy közösségével és a bódhiszattvák nagy közösségével együtt. Akkor a Buddha a jelenségek kategóriáira irányuló, Mély Megvilágítás nevű összpontosításba merült. Ugyanekkor a nemes Avalókitésvara bódhiszattva mahászattva magát a bölcsesség mély tökéletességének gyakorlatát szemlélve az öt halmazt is öntermészettől üresnek látta.
 
 Ekkor a Buddha ereje által a tiszteletre méltó Sáriputra így szólt a nemes Avalókitésvara bódhiszattva mahászattvához: „Hogyan képezze magát a nemzetség bármely gyermeke, aki a bölcsesség mély tökéletességét kívánja gyakorolni?”
 
@@ -34,3 +34,5 @@ Sáriputra, a bódhiszattva mahászattva így képezze magát a bölcsesség mé
 Ekkor a Buddha kiemelkedett abból az összpontosításból, és megdicsérte a nemes Avalókitésvara bódhiszattva mahászattvát: „Jól mondtad, jól mondtad, nemzetség fia. Így van, így van. A bölcsesség mély tökéletességét pontosan úgy kell gyakorolni, ahogyan kifejtetted. Még a tathágaták is örvendeznek.”
 
 Miután a Buddha így szólt, a tiszteletre méltó Sáradvatíputra, a nemes Avalókitésvara bódhiszattva mahászattva, az egész gyülekezet, valamint a világ, isteneivel, embereivel, aszuráival és gandharváival együtt, örvendezett és magasztalta a Buddha szavait.
+
+*Itt ér véget az Árja Bhagavatí Pradzsnyápáramitá Hridaja Szútra.*
