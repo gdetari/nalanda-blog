@@ -22,6 +22,8 @@ h3 { font-size: 1.3rem; }
 a { color: var(--accent); text-underline-offset: .16em; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .entries { list-style: none; margin: 3rem 0 0; padding: 0; }
+.category { margin: 3rem 0 0; font: 600 .82rem/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.category + .entries { margin-top: .6rem; }
 .entries li { border-top: 1px solid var(--line); padding: 1.15rem 0; }
 .entries a { display: inline; font-size: 1.35rem; color: var(--ink); font-weight: 700; overflow-wrap: anywhere; }
 .entries time { margin-top: .4rem; display: block; }

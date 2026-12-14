@@ -1,6 +1,7 @@
 ---
 title: Öt halmaz
 date: 2026-12-12
+category: tanítás
 ---
 1. A forma halmaza
 2. Az érzés halmaza

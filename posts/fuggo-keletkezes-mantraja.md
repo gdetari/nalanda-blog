@@ -1,6 +1,7 @@
 ---
 title: A függő keletkezés lényegének mantrája
 date: 2026-12-14
+category: mantra
 ---
 _[szkt. Pratítjaszamutpáda Hridaja Mantra, tib. tendrel nyingpo zung]_
 

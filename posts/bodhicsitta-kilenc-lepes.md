@@ -1,6 +1,7 @@
 ---
 title: Önmagunk és mások egyenlővé tétele és felcserélése
 date: 2026-12-12
+category: tanítás
 ---
 1. Önmagunk és mások egyenlővé tétele
 2. Elmélkedés önmagunk előtérbe helyezésének hátrányairól

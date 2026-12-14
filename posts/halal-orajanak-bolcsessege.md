@@ -1,6 +1,7 @@
 ---
 title: "A nemes mahájána szútra: „A halál órájának magasztos bölcsessége”"
 date: 2026-12-13
+category: szútra
 ---
 _[szkt. Árja Atjajadnyána Náma Mahájána Szútra, tib. phakpa daka jese sedzsava thekpa csenpö do]_
 

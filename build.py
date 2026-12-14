@@ -12,6 +12,8 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "dist"
 CONFIG = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
+# Homepage sections, in this order. Posts without a category are listed last.
+CATEGORIES = CONFIG.get("categories", [])
 # CommonMark lets an unindented heading end a list on the very next line.
 MARKDOWN = "commonmark_x-raw_html-raw_attribute-fenced_divs-bracketed_spans"
 BASE_URL = (os.environ.get("SITE_BASE_URL") or "").rstrip("/")
@@ -89,7 +91,10 @@ for source in sorted((ROOT / "posts").glob("*.md")):
         raise SystemExit(f"{source.name}: expected a title and date (YYYY-MM-DD): {exc}") from exc
     ast["meta"] = {}
     article = pandoc(json.dumps(ast, ensure_ascii=False), "--from", "json", "--to", "html5", "--no-highlight")
-    posts.append((term, source.stem, title, meta_text(meta, "description"), article))
+    category = meta_text(meta, "category")
+    if category and category not in CATEGORIES:
+        raise SystemExit(f"{source.name}: category must be one of: {', '.join(CATEGORIES)}")
+    posts.append((term, source.stem, title, meta_text(meta, "description"), article, category))
 
 if OUT.is_symlink():
     raise SystemExit("dist/ must not be a symlink")
@@ -98,15 +103,21 @@ if OUT.exists():
 OUT.mkdir()
 shutil.copyfile(ROOT / "style.css", OUT / "style.css")
 (OUT / ".nojekyll").touch()
-entries = []
-for term, slug, title, description, article in sorted(posts, reverse=True):
+entries = {}
+for term, slug, title, description, article, category in sorted(posts, reverse=True):
     path = f"/posts/{slug}/"
     folder = OUT / path.lstrip("/")
     folder.mkdir(parents=True)
     content = f'<article><h1>{e(title)}</h1><div class="prose">{article}</div></article>'
     (folder / "index.html").write_text(page(title, content, description, path), encoding="utf-8")
-    entries.append(f'<li><a href="{e(BASE + path)}">{e(title)}</a>{post_date(term)}</li>')
-listing = '<ul class="entries">' + "".join(entries) + "</ul>" if entries else "<p>No posts yet.</p>"
+    entries.setdefault(category, []).append(
+        f'<li><a href="{e(BASE + path)}">{e(title)}</a>{post_date(term)}</li>')
+sections = []
+for category in [*CATEGORIES, ""]:
+    if category in entries:
+        heading = f'<h2 class="category">{e(category.capitalize())}</h2>' if category else ""
+        sections.append(heading + '<ul class="entries">' + "".join(entries[category]) + "</ul>")
+listing = "".join(sections) or "<p>No posts yet.</p>"
 description = f'<p>{e(CONFIG["description"])}</p>' if CONFIG["description"] else ""
 (OUT / "index.html").write_text(page(CONFIG["title"], description + listing), encoding="utf-8")
 print(f"Built {len(posts)} post(s).")

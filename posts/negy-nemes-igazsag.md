@@ -1,6 +1,7 @@
 ---
 title: Négy nemes igazság
 date: 2026-12-12
+category: tanítás
 ---
 1. A szenvedés igazsága
 2. A szenvedés eredetének igazsága
