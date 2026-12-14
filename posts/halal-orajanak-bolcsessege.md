@@ -12,29 +12,29 @@ Ekkor Ákásagarbha bódhiszattva mahászattva leborult az Áldott előtt, és �
 
 Az Áldott így felelt: „Ákásagarbha, amikor a bódhiszattva a halál küszöbére ér, a halál órájának magasztos bölcsességét kell elmélyítenie. A halál órájának magasztos bölcsessége pedig a következő:
 
-Minden jelenség természeténél fogva teljesen tiszta. Ezért annak a világos megértését kell elmélyíteni, hogy nincsenek dolgok.
+Minden jelenség természeténél fogva teljesen tiszta. Ezért el kell mélyíteni azt a világos megértést, hogy nincsenek dolgok.
 
-Minden jelenség a megvilágosodás elméjében foglaltatik. Ezért a nagy együttérzés világos megértését kell elmélyíteni.
+Minden jelenség benne van a megvilágosodás elméjében. Ezért el kell mélyíteni a nagy együttérzés világos megértését.
 
-Minden jelenség természeténél fogva tiszta fény. Ezért a meg nem figyelés világos megértését kell elmélyíteni.
+Minden jelenség természeténél fogva tiszta fény. Ezért el kell mélyíteni a meg nem figyelés világos megértését.
 
-Minden dolog állandótlan. Ezért a bármihez való ragaszkodás hiányának világos megértését kell elmélyíteni.
+Minden dolog állandótlan. Ezért el kell mélyíteni a semmihez sem ragaszkodás világos megértését.
 
-Az elme felismerése magasztos bölcsesség. Ezért annak a világos megértését kell elmélyíteni, hogy a buddha nem máshol keresendő.”
+Az elme felismerése magasztos bölcsesség. Ezért el kell mélyíteni azt a világos megértést, hogy a buddhát nem máshol kell keresni.”
 
 Ekkor az Áldott a következő verseket mondta:
 
 > „Mivel a jelenségek természetüknél fogva teljesen tiszták,  
-> annak a világos megértését kell elmélyíteni, hogy nincsenek dolgok.
+> el kell mélyíteni azt a világos megértést, hogy nincsenek dolgok.
 > 
-> Mivel a jelenségek teljesen összekapcsolódnak a megvilágosodás elméjével,  
-> a nagy együttérzés világos megértését kell elmélyíteni.
+> Mivel a jelenségek a megvilágosodás elméjéhez kapcsolódnak,  
+> el kell mélyíteni a nagy együttérzés világos megértését.
 > 
 > Mivel a jelenségek természetüknél fogva tiszta fény,  
-> a meg nem figyelés világos megértését kell elmélyíteni.
+> el kell mélyíteni a meg nem figyelés világos megértését.
 > 
 > Mivel minden dolog állandótlan,  
-> a ragaszkodás hiányának világos megértését kell elmélyíteni.
+> el kell mélyíteni a ragaszkodás hiányának világos megértését.
 > 
 > Mivel az elme a magasztos bölcsesség keletkezésének oka,  
 > ne keresd máshol a buddhát!”
