@@ -27,6 +27,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .entries li { border-top: 1px solid var(--line); padding: 1.15rem 0; }
 .entries a { display: inline; font-size: 1.35rem; color: var(--ink); font-weight: 700; overflow-wrap: anywhere; }
 .entries time { margin-top: .4rem; display: block; }
+.author { margin: 0; text-align: right; font-style: italic; color: var(--muted); }
 .prose { margin-block: 2.65rem; overflow-wrap: anywhere; }
 .prose p, .prose ul, .prose ol { margin-block: 1.15rem; }
 .prose :is(h2, h3, h4, h5, h6) { margin-block: 2rem .9rem; }

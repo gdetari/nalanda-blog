@@ -92,9 +92,10 @@ for source in sorted((ROOT / "posts").glob("*.md")):
     ast["meta"] = {}
     article = pandoc(json.dumps(ast, ensure_ascii=False), "--from", "json", "--to", "html5", "--no-highlight")
     category = meta_text(meta, "category")
+    author = meta_text(meta, "author")
     if category and category not in CATEGORIES:
         raise SystemExit(f"{source.name}: category must be one of: {', '.join(CATEGORIES)}")
-    posts.append((term, source.stem, title, meta_text(meta, "description"), article, category))
+    posts.append((term, source.stem, title, meta_text(meta, "description"), article, category, author))
 
 if OUT.is_symlink():
     raise SystemExit("dist/ must not be a symlink")
@@ -104,11 +105,12 @@ OUT.mkdir()
 shutil.copyfile(ROOT / "style.css", OUT / "style.css")
 (OUT / ".nojekyll").touch()
 entries = {}
-for term, slug, title, description, article, category in sorted(posts, reverse=True):
+for term, slug, title, description, article, category, author in sorted(posts, reverse=True):
     path = f"/posts/{slug}/"
     folder = OUT / path.lstrip("/")
     folder.mkdir(parents=True)
-    content = f'<article><h1>{e(title)}</h1><div class="prose">{article}</div></article>'
+    byline = f'<p class="author">{e(author)}</p>' if author else ""
+    content = f'<article><h1>{e(title)}</h1>{byline}<div class="prose">{article}</div></article>'
     (folder / "index.html").write_text(page(title, content, description, path), encoding="utf-8")
     entries.setdefault(category, []).append(
         f'<li><a href="{e(BASE + path)}">{e(title)}</a>{post_date(term)}</li>')

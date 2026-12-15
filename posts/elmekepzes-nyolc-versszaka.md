@@ -2,10 +2,9 @@
 title: Az elmeképzés nyolc versszaka
 date: 2026-12-14
 category: vers
+author: Gese Langri Thangpa
 ---
 _[tib. lodzsong cik gyema]_
-
-Gese Langri Thangpa
 
 **1.** Tartsak mindig becsben minden érző lényt  
 azzal az elhatározással,  
