@@ -59,7 +59,10 @@ def page(title, content, description="", path="/"):
 <link rel="stylesheet" href="{e(BASE)}/style.css">
 </head>
 <body>
-<header><div class="frame"><a class="brand" href="{e(BASE)}/">{e(sitename)}</a></div></header>
+<header><div class="frame">
+  <a class="brand" href="{e(BASE)}/">{e(sitename)}</a>
+  <a class="contact" lang="hu" href="mailto:{e(CONFIG["contact_email"])}">Kapcsolat</a>
+</div></header>
 <main class="frame" id="main">{content}</main>
 </body>
 </html>

@@ -10,9 +10,11 @@
 body { margin: 0; background: var(--paper); color: var(--ink); font: 1.18rem/1.75 Georgia, serif; }
 .frame { width: min(100% - 3rem, 39rem); margin-inline: auto; }
 header { border-bottom: 1px solid var(--line); }
-header .frame { min-height: 4.6rem; display: flex; align-items: center; }
+header .frame { min-height: 4.6rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 header a { color: var(--ink); text-decoration: none; }
 .brand { font-weight: 700; }
+.contact { font: .875rem/1.5 system-ui, sans-serif; padding-block: .75rem; }
+.contact:hover { text-decoration: underline; }
 main.frame { min-height: 63vh; padding-block: clamp(3rem, 10vw, 6.5rem) 4rem; }
 h1, h2, h3 { line-height: 1.14; letter-spacing: -.025em; text-wrap: balance; }
 h1 { font-size: clamp(2.5rem, 9vw, 4.4rem); margin: .85rem 0 1rem; overflow-wrap: anywhere; }
