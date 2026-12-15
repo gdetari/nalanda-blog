@@ -1,6 +1,5 @@
 ---
 title: Szívszútra
-date: 2026-12-12
 category: szútra
 ---
 **A bölcsesség tökéletességének szútrája**

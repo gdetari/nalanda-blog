@@ -1,5 +1,4 @@
 """Build a publication from the Markdown files intentionally placed in posts/."""
-from datetime import date
 from html import escape
 import json
 import os
@@ -67,10 +66,6 @@ def page(title, content, description="", path="/"):
 """
 
 
-def post_date(d):
-    return f'<time datetime="{d.isoformat()}">{d.strftime("%B")} {d.day}, {d.year}</time>'
-
-
 posts = []
 for source in sorted((ROOT / "posts").glob("*.md")):
     if source.is_symlink() or not source.is_file():
@@ -86,16 +81,15 @@ for source in sorted((ROOT / "posts").glob("*.md")):
         title = meta_text(meta, "title")
         if not title:
             raise ValueError("title is required")
-        term = date.fromisoformat(meta_text(meta, "date"))
     except (ValueError, TypeError) as exc:
-        raise SystemExit(f"{source.name}: expected a title and date (YYYY-MM-DD): {exc}") from exc
+        raise SystemExit(f"{source.name}: {exc}") from exc
     ast["meta"] = {}
     article = pandoc(json.dumps(ast, ensure_ascii=False), "--from", "json", "--to", "html5", "--no-highlight")
     category = meta_text(meta, "category")
     author = meta_text(meta, "author")
     if category and category not in CATEGORIES:
         raise SystemExit(f"{source.name}: category must be one of: {', '.join(CATEGORIES)}")
-    posts.append((term, source.stem, title, meta_text(meta, "description"), article, category, author))
+    posts.append((title, source.stem, meta_text(meta, "description"), article, category, author))
 
 if OUT.is_symlink():
     raise SystemExit("dist/ must not be a symlink")
@@ -105,15 +99,14 @@ OUT.mkdir()
 shutil.copyfile(ROOT / "style.css", OUT / "style.css")
 (OUT / ".nojekyll").touch()
 entries = {}
-for term, slug, title, description, article, category, author in sorted(posts, reverse=True):
+for title, slug, description, article, category, author in sorted(posts, key=lambda post: post[0].casefold()):
     path = f"/posts/{slug}/"
     folder = OUT / path.lstrip("/")
     folder.mkdir(parents=True)
     byline = f'<p class="author">{e(author)}</p>' if author else ""
     content = f'<article><h1>{e(title)}</h1>{byline}<div class="prose">{article}</div></article>'
     (folder / "index.html").write_text(page(title, content, description, path), encoding="utf-8")
-    entries.setdefault(category, []).append(
-        f'<li><a href="{e(BASE + path)}">{e(title)}</a>{post_date(term)}</li>')
+    entries.setdefault(category, []).append(f'<li><a href="{e(BASE + path)}">{e(title)}</a></li>')
 sections = []
 for category in [*CATEGORIES, ""]:
     if category in entries:

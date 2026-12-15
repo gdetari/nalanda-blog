@@ -13,7 +13,6 @@ header { border-bottom: 1px solid var(--line); }
 header .frame { min-height: 4.6rem; display: flex; align-items: center; }
 header a { color: var(--ink); text-decoration: none; }
 .brand { font-weight: 700; }
-time { font: .82rem/1.4 system-ui, sans-serif; color: var(--muted); }
 main.frame { min-height: 63vh; padding-block: clamp(3rem, 10vw, 6.5rem) 4rem; }
 h1, h2, h3 { line-height: 1.14; letter-spacing: -.025em; text-wrap: balance; }
 h1 { font-size: clamp(2.5rem, 9vw, 4.4rem); margin: .85rem 0 1rem; overflow-wrap: anywhere; }
@@ -26,7 +25,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .category + .entries { margin-top: .6rem; }
 .entries li { border-top: 1px solid var(--line); padding: 1.15rem 0; }
 .entries a { display: inline; font-size: 1.35rem; color: var(--ink); font-weight: 700; overflow-wrap: anywhere; }
-.entries time { margin-top: .4rem; display: block; }
 .author { margin: 0; text-align: right; font-style: italic; color: var(--muted); }
 .prose { margin-block: 2.65rem; overflow-wrap: anywhere; }
 .prose p, .prose ul, .prose ol { margin-block: 1.15rem; }

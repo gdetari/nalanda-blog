@@ -1,6 +1,5 @@
 ---
 title: Az elmeképzés nyolc versszaka
-date: 2026-12-14
 category: vers
 author: Gese Langri Thangpa
 ---
