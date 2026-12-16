@@ -1,4 +1,4 @@
-"""Build a publication from the Markdown files intentionally placed in posts/."""
+"""Build dist/ from the Markdown posts in posts/."""
 from html import escape
 import json
 import os
@@ -10,112 +10,103 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "dist"
-CONFIG = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
-# Homepage sections, in this order. Posts without a category are listed last.
-CATEGORIES = CONFIG.get("categories", [])
-# CommonMark lets an unindented heading end a list on the very next line.
+SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
+TEMPLATE = (ROOT / "page.html").read_text(encoding="utf-8")
+CATEGORIES = SITE.get("categories", [])
 MARKDOWN = "commonmark_x-raw_html-raw_attribute-fenced_divs-bracketed_spans"
-BASE_URL = (os.environ.get("SITE_BASE_URL") or "").rstrip("/")
-BASE = urlsplit(BASE_URL).path.rstrip("/")
-if BASE_URL and (urlsplit(BASE_URL).scheme not in {"https", "http"} or not urlsplit(BASE_URL).netloc):
+BASE_URL = os.getenv("SITE_BASE_URL", "").rstrip("/")
+url = urlsplit(BASE_URL)
+if BASE_URL and (url.scheme not in {"https", "http"} or not url.netloc):
     raise SystemExit("SITE_BASE_URL must be an absolute HTTP(S) URL, including any site path.")
+BASE = escape(url.path.rstrip("/"))
 
 
-def e(text):
-    return escape(str(text), quote=True)
+def pandoc(text, source, target, *options):
+    cmd = ["pandoc", "-f", source, "-t", target, *options]
+    return subprocess.check_output(cmd, input=text, encoding="utf-8")
 
 
-def pandoc(text, *options):
-    p = subprocess.run(["pandoc", "--from", MARKDOWN, *options],
-                       input=text, text=True, encoding="utf-8", capture_output=True, check=True)
-    return p.stdout
+def page(title, content, path="/", description=""):
+    name = SITE["title"]
+    display = title if title == name else f"{title} · {name}"
+    canonical = f'<link rel="canonical" href="{escape(BASE_URL + path)}">' if BASE_URL else ""
+    return TEMPLATE.format(
+        title=escape(display), name=escape(name), language=escape(SITE.get("language", "en")),
+        description=escape(description or SITE["description"]), email=escape(SITE["contact_email"]),
+        base=BASE, canonical=canonical, content=content,
+    )
 
 
-def meta_text(meta, name, default=""):
-    value = meta.get(name)
-    if not value:
-        return default
-    if value["t"] == "MetaString":
-        return value["c"]
-    if value["t"] == "MetaInlines":
-        return pandoc(json.dumps({"pandoc-api-version": AST_VERSION,
-                                  "meta": {}, "blocks": [{"t": "Plain", "c": value["c"]}]}),
-                      "--from", "json", "--to", "plain").strip()
-    raise ValueError(f"{name} must be text")
-
-
-def page(title, content, description="", path="/"):
-    sitename = CONFIG["title"]
-    display_title = f"{title} · {sitename}" if title != sitename else title
-    canonical = f'<link rel="canonical" href="{e(BASE_URL + path)}">' if BASE_URL else ""
-    return f"""<!doctype html>
-<html lang="{e(CONFIG.get("language", "en"))}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{e(description or CONFIG["description"])}">
-<title>{e(display_title)}</title>
-{canonical}
-<link rel="stylesheet" href="{e(BASE)}/style.css">
-</head>
-<body>
-<header><div class="frame">
-  <a class="brand" href="{e(BASE)}/">{e(sitename)}</a>
-  <a class="contact" lang="hu" href="mailto:{e(CONFIG["contact_email"])}">Kapcsolat</a>
-</div></header>
-<main class="frame" id="main">{content}</main>
-</body>
-</html>
-"""
-
-
-posts = []
-for source in sorted((ROOT / "posts").glob("*.md")):
-    if source.is_symlink() or not source.is_file():
-        continue
+def post(source, path, highlighting):
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", source.stem):
         raise SystemExit(f"{source.name}: use a lowercase hyphenated filename")
-    ast = json.loads(pandoc(source.read_text(encoding="utf-8"), "--to", "json"))
-    AST_VERSION = ast["pandoc-api-version"]
-    meta = ast["meta"]
+    doc = json.loads(pandoc(source.read_text(encoding="utf-8"), MARKDOWN, "json"))
+    meta = doc["meta"]
+    doc["meta"] = {}
     if meta.get("draft", {}).get("c") is True:
         raise SystemExit(f"{source.name}: draft is in posts/. Move it outside posts/ before publishing.")
-    try:
-        title = meta_text(meta, "title")
-        if not title:
-            raise ValueError("title is required")
-    except (ValueError, TypeError) as exc:
-        raise SystemExit(f"{source.name}: {exc}") from exc
-    ast["meta"] = {}
-    article = pandoc(json.dumps(ast, ensure_ascii=False), "--from", "json", "--to", "html5", "--no-highlight")
-    category = meta_text(meta, "category")
-    author = meta_text(meta, "author")
+
+    def field(key):
+        value = meta.get(key, {"t": "MetaString", "c": ""})
+        if value["t"] == "MetaString":
+            return value["c"]
+        if value["t"] != "MetaInlines":
+            raise SystemExit(f"{source.name}: {key} must be text")
+        plain = {**doc, "blocks": [{"t": "Plain", "c": value["c"]}]}
+        return pandoc(json.dumps(plain), "json", "plain").strip()
+
+    title, category, author = field("title"), field("category"), field("author")
+    if not title:
+        raise SystemExit(f"{source.name}: title is required")
     if category and category not in CATEGORIES:
         raise SystemExit(f"{source.name}: category must be one of: {', '.join(CATEGORIES)}")
-    posts.append((title, source.stem, meta_text(meta, "description"), article, category, author))
+    byline = f'<p class="author">{escape(author)}</p>' if author else ""
+    prose = "prose verses" if category == "vers" else "prose"
+    body = pandoc(json.dumps(doc), "json", "html5", highlighting)
+    content = f'<article><h1>{escape(title)}</h1>{byline}<div class="{prose}">{body}</div></article>'
+    return title, category, page(title, content, path, field("description"))
 
-if OUT.is_symlink():
-    raise SystemExit("dist/ must not be a symlink")
-if OUT.exists():
-    shutil.rmtree(OUT)
-OUT.mkdir()
-shutil.copyfile(ROOT / "style.css", OUT / "style.css")
-(OUT / ".nojekyll").touch()
-entries = {}
-for title, slug, description, article, category, author in sorted(posts, key=lambda post: post[0].casefold()):
-    path = f"/posts/{slug}/"
-    folder = OUT / path.lstrip("/")
-    folder.mkdir(parents=True)
-    byline = f'<p class="author">{e(author)}</p>' if author else ""
-    content = f'<article><h1>{e(title)}</h1>{byline}<div class="prose">{article}</div></article>'
-    (folder / "index.html").write_text(page(title, content, description, path), encoding="utf-8")
-    entries.setdefault(category, []).append(f'<li><a href="{e(BASE + path)}">{e(title)}</a></li>')
-sections = []
-for category in [*CATEGORIES, ""]:
-    if category in entries:
-        heading = f'<h2 class="category">{e(category.capitalize())}</h2>' if category else ""
-        sections.append(heading + '<ul class="entries">' + "".join(entries[category]) + "</ul>")
-listing = "".join(sections) or "<p>No posts yet.</p>"
-description = f'<p>{e(CONFIG["description"])}</p>' if CONFIG["description"] else ""
-(OUT / "index.html").write_text(page(CONFIG["title"], description + listing), encoding="utf-8")
-print(f"Built {len(posts)} post(s).")
+
+def homepage(groups):
+    sections = []
+    for category, entries in groups.items():
+        if not entries:
+            continue
+        if category:
+            sections.append(f'<h2 class="category">{escape(category.capitalize())}</h2>')
+        links = "".join(link for _, link in sorted(entries))
+        sections.append(f'<ul class="entries">{links}</ul>')
+    intro = f'<p>{escape(SITE["description"])}</p>' if SITE["description"] else ""
+    return page(SITE["title"], intro + ("".join(sections) or "<p>No posts yet.</p>"))
+
+
+def build():
+    options = subprocess.check_output(["pandoc", "--help"])
+    highlighting = "--syntax-highlighting=none" if b"--syntax-highlighting" in options else "--no-highlight"
+    pages = {}
+    groups = {name: [] for name in [*CATEGORIES, ""]}
+    for source in sorted((ROOT / "posts").glob("*.md")):
+        if source.is_symlink() or not source.is_file():
+            continue
+        path = f"/posts/{source.stem}/"
+        title, category, html = post(source, path, highlighting)
+        pages[path] = html
+        link = f'<li><a href="{BASE}{path}">{escape(title)}</a></li>'
+        groups[category].append((title.casefold(), link))
+    pages["/"] = homepage(groups)
+
+    if OUT.is_symlink():
+        raise SystemExit("dist/ must not be a symlink")
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    for path, html in pages.items():
+        folder = OUT / path.lstrip("/")
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / "index.html").write_text(html, encoding="utf-8")
+    shutil.copyfile(ROOT / "style.css", OUT / "style.css")
+    (OUT / ".nojekyll").touch()
+    print(f"Built {len(pages) - 1} post(s).")
+
+
+if __name__ == "__main__":
+    build()
