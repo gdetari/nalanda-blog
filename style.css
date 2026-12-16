@@ -24,7 +24,7 @@ header .frame { min-height: 4.6rem; display: flex; justify-content: space-betwee
 header a { text-decoration: none; }
 .contact { font: .875rem/1.5 system-ui, sans-serif; padding-block: .75rem; }
 .contact:hover { text-decoration: underline; }
-.brand, .entries a, .verses > ol > li::marker { font-weight: 700; }
+.brand, .entries a { font-weight: 700; }
 
 h1, h2, h3 { line-height: 1.14; letter-spacing: -.025em; text-wrap: balance; }
 h1 { font-size: clamp(2.5rem, 9vw, 4.4rem); margin: .85rem 0 1rem; }
@@ -39,8 +39,6 @@ h3 { font-size: 1.3rem; }
 .prose { margin-block: 2.65rem; }
 .prose :is(p, ul, ol) { margin-block: 1.15rem; }
 .prose :is(h2, h3, h4, h5, h6) { margin-block: 2rem .9rem; }
-.verses > ol { padding-inline-start: 1.75em; }
-@media (min-width: 44rem) { .verses > ol { padding-inline-start: 0; } }
 blockquote { border-inline-start: .2rem solid var(--line); padding-inline-start: 1.25rem; margin-inline: 0; color: var(--muted); }
 pre { background: var(--wash); padding: 1rem; overflow: auto; font-size: .88rem; }
 code { font-size: .85em; }

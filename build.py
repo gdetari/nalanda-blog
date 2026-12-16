@@ -61,9 +61,8 @@ def post(source, path, highlighting):
     if category and category not in CATEGORIES:
         raise SystemExit(f"{source.name}: category must be one of: {', '.join(CATEGORIES)}")
     byline = f'<p class="author">{escape(author)}</p>' if author else ""
-    prose = "prose verses" if category == "vers" else "prose"
     body = pandoc(json.dumps(doc), "json", "html5", highlighting)
-    content = f'<article><h1>{escape(title)}</h1>{byline}<div class="{prose}">{body}</div></article>'
+    content = f'<article><h1>{escape(title)}</h1>{byline}<div class="prose">{body}</div></article>'
     return title, category, page(title, content, path, field("description"))
 
 
