@@ -15,7 +15,7 @@ tekintsem magam mindenkinél alábbvalónak,
 másokat pedig szívem legmélyéből,  
 tisztelettel tartsak magamnál különbnek.
 
-**3.** Minden cselekedetem közben vizsgáljam elmémet,  
+**3.** Minden cselekedetem közben fürkésszem elmémet,  
 és amint gyötrelem keletkezik benne,  
 mivel az magamat is, másokat is romlásba dönt,  
 szembeszállva vele, erővel hárítsam el.
@@ -25,8 +25,8 @@ szembeszállva vele, erővel hárítsam el.
 mint aki ékkövek kincsére bukkant,  
 tartsam őket becsben, hiszen nehéz rájuk találni.
 
-**5.** Amikor engem mások irigységből  
-szidalommal, rágalommal és más méltatlansággal illetnek,  
+**5.** Amikor mások irigységből  
+szidalommal, rágalommal és más méltatlansággal illetnek engem,  
 vállaljam magamra a vereséget,  
 a győzelmet pedig kínáljam fel másoknak.
 
