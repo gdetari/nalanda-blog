@@ -16,7 +16,7 @@ A Tanító, az Áldott, a Tathágata, az Arhat, a tökéletesen és teljesen Fel
    hírneved ragyog a három világban;\
    Oltalmazó, aki elnyerted a legjobbat, leborulok előtted.
 
-3. A legfőbb jegyeket viseled, arcod, mint a folttalan hold,\
+3. Legfőbb jegyek ékesítenek, arcod folttalan hold,\
    színed, mint az arany – leborulok előtted.\
    Portól mentes, mint te, nincs a három világban.\
    Páratlan Bölcs, leborulok előtted.
