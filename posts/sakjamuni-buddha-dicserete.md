@@ -4,59 +4,59 @@ category: vers
 ---
 _[tib. gyüncsak szumpa]_
 
-A Tanító, az Áldott, a Tathágata, az Arhat, a tökéletesen és teljesen Felébredett, a tudásban és helyes tettekben tökéletes, a Szugata, a világ ismerője, a megszelídítendő emberek felülmúlhatatlan vezetője, az istenek és emberek tanítója; a Buddha, az Áldott, a dicsőséges Győzedelmes, a Sákja nemzetségből való Legyőző előtt leborulok, felajánlást teszek neki, és menedéket veszek nála. (3×)
+Tanító, Áldott, Tathágata, Arhat, tökéletesen és teljesen Felébredett, tudásban és erényes tettekben tökéletes, Szugata, a világ ismerője, a megszelídítendő emberek felülmúlhatatlan vezetője, istenek és emberek tanítója; Buddha, Áldott, dicsőséges Győzedelmes, a Sákja nemzetségből való Legyőző – leborulok előtted, felajánlást teszek neked, és menedéket veszek nálad. (3×)
 
-1. Amikor megszülettél, emberek legkiválóbbja,\
-   hét lépést tettél ezen a földön,\
-   majd így szóltál: „A legfőbb vagyok ezen a világon.”\
+1. Amikor megszülettél, ó, emberek legkiválóbbja,\
+   hét lépést tettél e földön,\
+   majd így szóltál: „Én vagyok a legfőbb e világon.”\
    Leborulok előtted, aki már akkor bölcs voltál.
 
-2. Testeid teljesen tiszták, formád tökéletes;\
-   magasztos bölcsesség óceánja, aranyhegyhez hasonló;\
-   hírneved ragyog a három világban;\
-   Oltalmazó, aki elnyerted a legjobbat, leborulok előtted.
+2. Testeid tiszták, formád tisztasága páratlan;\
+   a magasztos bölcsesség óceánja, aranyhegyhez hasonló;\
+   hírneved mindhárom világban tündököl;\
+   Oltalmazó, ki elnyerted a legfőbbet, leborulok előtted.
 
-3. Legfőbb jegyek ékesítenek, arcod folttalan hold,\
+3. A legfőbb jegyek ékesítenek, arcod, mint a folttalan hold,\
    színed, mint az arany – leborulok előtted.\
    Portól mentes, mint te, nincs a három világban.\
    Páratlan Bölcs, leborulok előtted.
 
 4. Nagy együttérzésű Oltalmazó,\
    mindentudó Tanító,\
-   az érdemek mezeje, jó tulajdonságok óceánja –\
+   érdemek mezeje, jó tulajdonságok hatalmas óceánja –\
    leborulok előtted, Tathágata.
 
 5. A tisztaság, amely megszabadít a ragaszkodástól,\
    az erény, amely kiszabadít az alsó létformákból,\
-   az egyetlen út, a magasztos végső valóság:\
+   az egyetlen út, a magasztos végső valóság –\
    leborulok a békehozó dharma előtt.
 
-6. A felszabadultak, akik meg is mutatják a felszabadulás útját,\
-   akik a képzéseknek szentelik magukat,\
-   a jó tulajdonságokban gazdag szent mező:\
+6. A felszabadultak, s a felszabadulás útját is megmutatják,\
+   akik odaadással követik az erkölcsi előírásokat,\
+   a felismerésekben gazdag szent mező –\
    leborulok a szangha előtt.
 
-7. Leborulok a Buddha, az emberek legkiválóbbja előtt,\
+7. Leborulok a Buddha, a két lábon járók legkiválóbbja előtt,\
    leborulok a védelmező dharma előtt,\
    leborulok a legfőbb szangha előtt,\
-   mindhárom előtt mindig tisztelettel leborulok.
+   mindhárom előtt mindig tisztelettel borulok le.
 
-8. A legnagyobb odaadással mindig leborulok\
-   mindazok előtt, akiket megillet a leborulás,\
+8. Mindenkor a legmélyebb odaadással borulok le\
+   mindazok előtt, akik leborulásra méltók,\
    annyi testemet ajánlva fel,\
-   ahány részecske alkotja a világokat.
+   ahány részecske alkotja az összes világot.
 
 9. Ne kövess el semmilyen vétket,\
    gyakorold tökéletesen az erényt,\
    szelídítsd meg teljesen az elmédet:\
    ez a Buddha tanítása.
 
-10. Csillag, hályog, mécsláng,\
+10. Csillag, látási csalódás, mécsláng,\
     káprázat, harmatcsepp vagy buborék,\
-    álom, villámlás, felhő:\
-    így szemléld az összetett jelenséget!
+    álom, villámfény, felhő:\
+    így szemlélj minden összetett jelenséget!
 
-11. Ezen érdemek révén az érző lények érjék el a mindentudást,\
+11. Ezen érdemek révén érjék el az érző lények a mindentudást,\
     győzzék le az ellenséget, a hibákat,\
     és szabaduljanak ki a szanszára óceánjából,\
-    ahol öregedés, betegség, halál hullámai háborognak.
+    ahol az öregedés, a betegség és a halál hullámai háborognak.

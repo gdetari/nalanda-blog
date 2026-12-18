@@ -6,41 +6,41 @@ author: Gese Langri Thangpa
 _[tib. lodzsong cik gyema]_
 
 1. Tartsak mindig becsben minden érző lényt\
-   azzal az elhatározással,\
-   hogy javukra megvalósítom a legfőbb célt,\
-   amely még a kívánságteljesítő drágakövet is felülmúlja.
+   azzal az elhatározással, hogy javukra elérem\
+   a legfőbb célt, mely többet ér\
+   még a kívánságteljesítő drágakőnél is.
 
-2. Bárhol és bárkivel vagyok is együtt,\
+2. Bárhol, bárkivel legyek is együtt,\
    tekintsem magam mindenkinél alábbvalónak,\
-   másokat pedig szívem legmélyéből,\
-   tisztelettel tartsak magamnál különbnek.
+   másokat pedig szívem legmélyéből tisztelve\
+   tartsak magamnál különbnek.
 
-3. Minden cselekedetem közben fürkésszem elmémet,\
-   és amint gyötrelem keletkezik benne,\
-   mivel az magamat is, másokat is romlásba dönt,\
-   szembeszállva vele, erővel hárítsam el.
+3. Minden tettem közben fürkésszem elmémet,\
+   és amint gondolati vagy érzelmi gyötrelem támad benne,\
+   mivel engem és másokat is veszélyeztet,\
+   erővel szálljak szembe vele és hárítsam el.
 
-4. Amikor rossz természetű lényeket látok,\
-   és olyanokat, akikre súlyos vétek és szenvedés nehezedik,\
-   mint aki ékkövek kincsére bukkant,\
-   tartsam őket becsben, hiszen nehéz rájuk találni.
+4. Amikor rossz természetű lényeket látok\
+   és olyanokat, akiket súlyos vétek és szenvedés nyomaszt,\
+   tartsam őket becsben – hisz ritkán lelni rájuk –,\
+   mintha kincset érő ékkövekre bukkantam volna!
 
-5. Amikor mások irigységből\
-   szidalommal, rágalommal és más méltatlansággal illetnek engem,\
-   vállaljam magamra a vereséget,\
-   a győzelmet pedig kínáljam fel másoknak.
+5. Ha mások irigységből méltatlanul bánnak velem,\
+   szidalmaznak, rágalmaznak és megvetnek,\
+   vállaljam magamra a vereséget,
+   a győzelmet pedig ajánljam fel másoknak.
 
-6. Ha valaki, akin segítettem,\
+7. Ha valaki, akin segítettem,\
    vagy akihez nagy reményeket fűztem,\
-   a legméltatlanabb módon bánt engem,\
-   tekintsem akkor is drága tanítómnak.
+   kegyetlenül bánik velem,\
+   akkor is tekintsem drága tanítómnak.
 
-7. Röviden: akár közvetlenül, akár közvetve\
-   kínáljak fel hasznot és boldogságot minden anyámnak,\
-   anyáim minden bántalmát és szenvedését pedig\
-   titokban vállaljam magamra.
+8. Röviden: közvetlenül és közvetve is\
+   ajánljak fel minden anyámnak jót és örömet,\
+   anyáim minden bántalmát és fájdalmát pedig\
+   csendben vállaljam magamra.
 
-8. Mindezen ne ejtsen foltot\
+9. Ne ejtsen foltot mindezen\
    a nyolc világi szempont,\
-   és minden jelenséget káprázatnak ismerve\
+   és felismerve, hogy minden jelenség káprázat,\
    kötődés nélkül szabaduljak fel a béklyók alól.
