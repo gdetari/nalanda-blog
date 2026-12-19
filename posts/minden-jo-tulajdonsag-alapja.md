@@ -7,14 +7,14 @@ tibetan: jönten künsir gyurma
 1. Minden jó tulajdonság alapja a jóságos guru,\
    helyes követése az út gyökere.\
    Áldj meg, hogy ezt világosan látva\
-   minden erőmmel, mély tisztelettel kövessem.
+   minden erőmmel, mély tisztelettel kövessem őt.
 
 2. Ezen újraszületés drága szabadsága csak egyszer adatik meg,\
    oly nagy jelentőségű, s oly nehéz újra elnyerni –\
    áldj meg, hogy ezt megértve ébredjen bennem a szándék,\
-   hogy éjjel-nappal, szüntelen a legteljesebben éljek vele.
+   hogy éjjel-nappal, szüntelenül a legteljesebben éljek vele.
 
-3. Ez az élet állandótlan, mint a vízbuborék;\
+3. Az élet állandótlan, mint a vízbuborék;\
    ne feledjem, mily hamar elmúlik, s eljön a halál.\
    Halál után az erényes és erénytelen karma eredményei\
    úgy követnek, mint a testet az árnyék.
@@ -26,7 +26,7 @@ tibetan: jönten künsir gyurma
 
 5. A szanszára pompája nem elégít ki, nem lehet bízni benne;\
    hajszolása minden szenvedés kapuja.\
-   Áldj meg, hogy e hátrányokat látva\
+   Áldj meg, hogy e hátrányokat felismerve\
    hőn vágyjam a felszabadulás boldogságára.
 
 6. E tiszta gondolatból fakad az észbentartás,\
@@ -35,7 +35,7 @@ tibetan: jönten künsir gyurma
    Áldj meg, hogy ezt tegyem gyakorlásom lényegévé.
 
 7. Akárcsak én, a szanszára óceánjába\
-   zuhant minden vándorló lény, aki anyám volt.\
+   zuhant minden vándorló lény, aki valaha anyám volt.\
    Áldj meg, hogy ezt látva a legfőbb bódhicsittában\
    képezzem magam, s vállaljam felszabadításuk terhét.
 
