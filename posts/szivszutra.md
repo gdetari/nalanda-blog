@@ -1,11 +1,10 @@
 ---
 title: Szívszútra
 category: szútra
+subtitle: A bölcsesség tökéletességének szútrája
+sanskrit: Árja Bhagavatí Pradzsnyápáramitá Hridaja Szútra
+tibetan: serab nyingpo
 ---
-**A bölcsesség tökéletességének szútrája**
-
-*[szkt. Árja Bhagavatí Pradzsnyápáramitá Hridaja Szútra, tib. serab nyingpo]*
-
 Leborulok a nemes Három Ékkő előtt.
 
 Így hallottam egy alkalommal. A Buddha Rádzsagrihában, a Keselyű-csúcson időzött, a szerzetesek nagy közösségével és a bódhiszattvák nagy közösségével együtt. Akkor a Buddha a jelenségek kategóriáira irányuló, Mély Megvilágítás nevű összpontosításba merült. Ugyanekkor a nemes Avalókitésvara bódhiszattva mahászattva magát a bölcsesség mély tökéletességének gyakorlatát szemlélve az öt halmazt is öntermészettől üresnek látta.

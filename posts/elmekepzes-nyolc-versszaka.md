@@ -2,9 +2,8 @@
 title: Az elmeképzés nyolc versszaka
 category: vers
 author: Gese Langri Thangpa
+tibetan: lodzsong cik gyema
 ---
-_[tib. lodzsong cik gyema]_
-
 1. Tartsak mindig becsben minden érző lényt  
    azzal az elhatározással, hogy javukra elérem  
    a legfőbb célt, mely többet ér\

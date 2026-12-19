@@ -1,9 +1,8 @@
 ---
 title: Sákjamuni Buddha dicsérete
 category: vers
+tibetan: gyüncsak szumpa
 ---
-_[tib. gyüncsak szumpa]_
-
 Tanító, Áldott, Tathágata, Arhat, tökéletesen és teljesen Felébredett, tudásban és erényes tettekben tökéletes, Szugata, a világ ismerője, a megszelídítendő emberek felülmúlhatatlan vezetője, istenek és emberek tanítója; Buddha, Áldott, dicsőséges Győzedelmes, a Sákja nemzetségből való Legyőző – leborulok előtted, felajánlást teszek neked, és menedéket veszek nálad. (3×)
 
 1. Amikor megszülettél, ó, emberek legkiválóbbja,\

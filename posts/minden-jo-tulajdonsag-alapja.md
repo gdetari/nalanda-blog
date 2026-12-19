@@ -2,11 +2,8 @@
 title: Minden jó tulajdonság alapja
 category: vers
 author: Congkhapa láma
+tibetan: jönten künsir gyurma
 ---
-# Minden jó tulajdonság alapja
-
-*[tib. jönten künsir gyurma]*
-
 1. Minden jó tulajdonság alapja a jóságos guru,\
    helyes követése az út gyökere.\
    Áldj meg, hogy ezt világosan látva\

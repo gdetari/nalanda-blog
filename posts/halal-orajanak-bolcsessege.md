@@ -1,9 +1,9 @@
 ---
 title: "A nemes mahájána szútra: „A halál órájának magasztos bölcsessége”"
 category: szútra
+sanskrit: Árja Atjajadnyána Náma Mahájána Szútra
+tibetan: phakpa daka jese sedzsava thekpa csenpö do
 ---
-_[szkt. Árja Atjajadnyána Náma Mahájána Szútra, tib. phakpa daka jese sedzsava thekpa csenpö do]_
-
 Leborulok minden buddha és bódhiszattva előtt.
 
 Így hallottam egy alkalommal. Az Áldott az Akanistha világában, az istenek királyának palotájában időzött, és a dharmát tanította az egész gyülekezetnek.

@@ -60,9 +60,14 @@ def post(source, path, highlighting):
         raise SystemExit(f"{source.name}: title is required")
     if category and category not in CATEGORIES:
         raise SystemExit(f"{source.name}: category must be one of: {', '.join(CATEGORIES)}")
+    subtitle, sanskrit, tibetan = field("subtitle"), field("sanskrit"), field("tibetan")
+    subline = f'<p class="subtitle">{escape(subtitle)}</p>' if subtitle else ""
+    names = [f"{label} <i>{escape(name)}</i>" for label, name in (("szkt.", sanskrit), ("tib.", tibetan)) if name]
+    original = f'<p class="original">[{",<br>".join(names)}]</p>' if names else ""
     byline = f'<p class="author">{escape(author)}</p>' if author else ""
     body = pandoc(json.dumps(doc), "json", "html5", highlighting)
-    content = f'<article><h1>{escape(title)}</h1>{byline}<div class="prose">{body}</div></article>'
+    heading = f'<div class="heading"><h1>{escape(title)}</h1>{subline}{original}{byline}</div>'
+    content = f'<article>{heading}<div class="prose">{body}</div></article>'
     return title, category, page(title, content, path, field("description"))
 
 
