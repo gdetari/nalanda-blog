@@ -22,7 +22,7 @@ Minden dolog állandótlan. Ezért el kell mélyíteni a semmihez sem ragaszkod�
 
 Az elme felismerése magasztos bölcsesség. Ezért el kell mélyíteni azt a világos megértést, hogy nem másutt kell keresni a Buddhát.”
 
-Ekkor az Áldott a következő verseket mondta:
+Ekkor az Áldott versben így szólt:
 
 > „Mivel minden jelenség természeténél fogva teljesen tiszta,  
 > el kell mélyíteni azt a világos megértést, hogy nincsenek dolgok.

@@ -27,7 +27,7 @@ _[tib. lodzsong cik gyema]_
 
 5. Ha mások irigységből méltatlanul bánnak velem,\
    szidalmaznak, rágalmaznak és megvetnek,\
-   vállaljam magamra a vereséget,
+   vállaljam magamra a vereséget,\
    a győzelmet pedig ajánljam fel másoknak.
 
 7. Ha valaki, akin segítettem,\

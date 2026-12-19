@@ -8,7 +8,7 @@ Tanító, Áldott, Tathágata, Arhat, tökéletesen és teljesen Felébredett, t
 
 1. Amikor megszülettél, ó, emberek legkiválóbbja,\
    hét lépést tettél e földön,\
-   majd így szóltál: „Én vagyok a legfőbb e világon.”\
+   majd így szóltál: „A legfőbb vagyok e világon.”\
    Leborulok előtted, aki már akkor bölcs voltál.
 
 2. Testeid tiszták, formád tisztasága páratlan;\
