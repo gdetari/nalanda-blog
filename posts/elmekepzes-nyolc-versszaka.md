@@ -5,8 +5,8 @@ author: Gese Langri Thangpa
 ---
 _[tib. lodzsong cik gyema]_
 
-1. Tartsak mindig becsben minden érző lényt\
-   azzal az elhatározással, hogy javukra elérem\
+1. Tartsak mindig becsben minden érző lényt  
+   azzal az elhatározással, hogy javukra elérem  
    a legfőbb célt, mely többet ér\
    még a kívánságteljesítő drágakőnél is.
 
